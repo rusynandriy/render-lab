@@ -1,0 +1,62 @@
+render-lab — Asset Credits
+===========================
+All assets below are licensed CC0 1.0 Universal (Public Domain Dedication).
+No attribution required, but provided here for the record.
+
+HDRI
+----
+sky.hdr  (1k Radiance HDR)
+  Source: Poly Haven — "Kloofendal 48d Partly Cloudy (Pure Sky)"
+  URL: https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+  File: https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr
+  License: CC0
+
+TEXTURES (2k JPG, PBR map sets)
+-------------------------------
+grass_* (diff, nor, rough, ao, disp)
+  Source: Poly Haven — "Aerial Grass Rock" (slug: aerial_grass_rock)
+  URL: https://polyhaven.com/a/aerial_grass_rock
+  Base: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/
+  License: CC0
+
+rock_* (diff, nor, rough, ao, disp)
+  Source: Poly Haven — "Rock Boulder Dry" (slug: rock_boulder_dry)
+  URL: https://polyhaven.com/a/rock_boulder_dry
+  Base: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_dry/
+  License: CC0
+
+bark_* (diff, nor, rough, ao)
+  Source: Poly Haven — "Bark Brown 02" (slug: bark_brown_02)
+  URL: https://polyhaven.com/a/bark_brown_02
+  Base: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/
+  License: CC0
+
+dirt_* (diff, nor, rough, ao, disp)  [forest floor / dirt]
+  Source: Poly Haven — "Forrest Ground 01" (slug: forrest_ground_01)
+  URL: https://polyhaven.com/a/forrest_ground_01
+  Base: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_01/
+  License: CC0
+
+Map naming: diff = Diffuse/albedo, nor = Normal (OpenGL, nor_gl),
+rough = Roughness, ao = Ambient Occlusion, disp = Displacement/height.
+
+MODELS (self-contained GLB, packed from Poly Haven glTF + textures at 1k)
+------------------------------------------------------------------------
+tree.glb
+  Source: Poly Haven — "Fir Sapling" (slug: fir_sapling)
+  URL: https://polyhaven.com/a/fir_sapling
+  License: CC0
+
+rock.glb
+  Source: Poly Haven — "Boulder 01" (slug: boulder_01)
+  URL: https://polyhaven.com/a/boulder_01
+  License: CC0
+
+plant.glb
+  Source: Poly Haven — "Anthurium Botany 01" (slug: anthurium_botany_01)
+  URL: https://polyhaven.com/a/anthurium_botany_01
+  License: CC0
+
+Note: Poly Haven ships models as glTF with external textures. These were
+downloaded with their textures and packed into self-contained .glb files
+using gltf-pipeline (-b / binary embed). The CC0 license is unchanged.
